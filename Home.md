@@ -6,6 +6,6 @@
 * 3.be able to compute correct shadows and simple lighteffects
 
 important note: mostly all mathematical classes and methods are not discussed in this project.<br>
-for reusability porpuses i stored these i another project. however, i use them in this project very frequently,<br> so let this be a reference to my math projectfolder, if one want to see the concrete implementation of these.
+for reusability porpuses i stored these in another project. however, i use them in this project very frequently.
 
 [![screenshootDreieck.png](https://s10.postimg.org/qhj665ayh/screenshoot_Dreieck.png)](https://postimg.org/image/tbmbjld4l/)
